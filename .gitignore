@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+outputs/seed_replication_s*.npz
+outputs/seed_replication_partial_*.npz
+outputs/flash_readouts_*.npz
+outputs/multisession_test_pred_*.npy
